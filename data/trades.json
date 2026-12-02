@@ -1,8 +1,27 @@
 {
-  "updated": "2026-11-30T18:03:17.932229",
+  "updated": "2026-12-02T00:54:16.158422",
   "threshold_sek": 1000000,
-  "total": 468,
+  "total": 469,
   "trades": [
+    {
+      "id": "A004E248-1",
+      "published": "2026-12-01",
+      "company": "PPI Public Property Invest AB (publ)",
+      "person": "Jens-Fredrik Jalland",
+      "role": "Styrelseledamot",
+      "instrument": "Shares",
+      "instrument_type": "Aktie",
+      "isin": "SE0028799411",
+      "trade_type": "Förvärv",
+      "volume": "2 800 000",
+      "price": "19,0152",
+      "currency": "SEK",
+      "amount_sek": 53242560.0,
+      "trade_date": "2026-11-30",
+      "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E248-1?s%C3%B6kfunktion=Insyn",
+      "score": 82,
+      "score_detail": "3x köp av samma person"
+    },
     {
       "id": "A004E190-1",
       "published": "2026-11-30",
@@ -19,8 +38,8 @@
       "amount_sek": 2354000.0,
       "trade_date": "2026-11-30",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E190-1?s%C3%B6kfunktion=Insyn",
-      "score": 58,
-      "score_detail": ""
+      "score": 63,
+      "score_detail": "2x köp av samma person"
     },
     {
       "id": "A004E184-1",
@@ -38,8 +57,8 @@
       "amount_sek": 1274000.0,
       "trade_date": "2026-11-30",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E184-1?s%C3%B6kfunktion=Insyn",
-      "score": 46,
-      "score_detail": ""
+      "score": 51,
+      "score_detail": "2x köp av samma person"
     },
     {
       "id": "A004E194-1",
@@ -57,7 +76,7 @@
       "amount_sek": 3074999.9999999995,
       "trade_date": "2026-11-27",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E194-1?s%C3%B6kfunktion=Insyn",
-      "score": 59,
+      "score": 57,
       "score_detail": "2x köp av samma person"
     },
     {
@@ -76,7 +95,7 @@
       "amount_sek": 3288909.2508,
       "trade_date": "2026-11-27",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E188-1?s%C3%B6kfunktion=Insyn",
-      "score": 69,
+      "score": 67,
       "score_detail": "14x köp av samma person"
     },
     {
@@ -95,8 +114,8 @@
       "amount_sek": 41223000.0,
       "trade_date": "2026-11-27",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E183-1?s%C3%B6kfunktion=Insyn",
-      "score": 77,
-      "score_detail": "4x köp av samma person"
+      "score": 70,
+      "score_detail": "2x köp av samma person"
     },
     {
       "id": "A004E181-1",
@@ -114,8 +133,8 @@
       "amount_sek": 42521341.089999996,
       "trade_date": "2026-11-26",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E181-1?s%C3%B6kfunktion=Insyn",
-      "score": 75,
-      "score_detail": "4x köp av samma person"
+      "score": 70,
+      "score_detail": "2x köp av samma person"
     },
     {
       "id": "A004E132-1",
@@ -285,7 +304,7 @@
       "amount_sek": 10000047.20176,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E107-1?s%C3%B6kfunktion=Insyn",
-      "score": 60,
+      "score": 57,
       "score_detail": ""
     },
     {
@@ -304,7 +323,7 @@
       "amount_sek": 4281740.477299999,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E096-1?s%C3%B6kfunktion=Insyn",
-      "score": 57,
+      "score": 54,
       "score_detail": "2x köp av samma person"
     },
     {
@@ -323,7 +342,7 @@
       "amount_sek": 1030983.7949999999,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E083-1?s%C3%B6kfunktion=Insyn",
-      "score": 52,
+      "score": 49,
       "score_detail": ""
     },
     {
@@ -342,7 +361,7 @@
       "amount_sek": 2749471.5450999998,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E052-1?s%C3%B6kfunktion=Insyn",
-      "score": 49,
+      "score": 46,
       "score_detail": "2x köp av samma person"
     },
     {
@@ -361,7 +380,7 @@
       "amount_sek": 1029200.0,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E027-1?s%C3%B6kfunktion=Insyn",
-      "score": 52,
+      "score": 49,
       "score_detail": ""
     },
     {
@@ -380,7 +399,7 @@
       "amount_sek": 2641500.0,
       "trade_date": "2026-11-24",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E026-1?s%C3%B6kfunktion=Insyn",
-      "score": 48,
+      "score": 45,
       "score_detail": ""
     },
     {
@@ -513,7 +532,7 @@
       "amount_sek": 2375645.984,
       "trade_date": "2026-11-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D919-1?s%C3%B6kfunktion=Insyn",
-      "score": 55,
+      "score": 52,
       "score_detail": "6x köp av samma person"
     },
     {
@@ -532,7 +551,7 @@
       "amount_sek": 15606189.473399999,
       "trade_date": "2026-11-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D893-1?s%C3%B6kfunktion=Insyn",
-      "score": 67,
+      "score": 64,
       "score_detail": "3x köp av samma person"
     },
     {
@@ -551,7 +570,7 @@
       "amount_sek": 1254544.8991999999,
       "trade_date": "2026-11-16",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/RapportHistorik/Index/A004D891?s%C3%B6kfunktion=Insyn",
-      "score": 51,
+      "score": 48,
       "score_detail": "6x köp av samma person"
     },
     {
@@ -570,7 +589,7 @@
       "amount_sek": 10437190.0,
       "trade_date": "2026-11-16",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D891-1?s%C3%B6kfunktion=Insyn",
-      "score": 67,
+      "score": 64,
       "score_detail": "6x köp av samma person"
     },
     {
@@ -589,7 +608,7 @@
       "amount_sek": 9287729.549,
       "trade_date": "2026-11-16",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D855-1?s%C3%B6kfunktion=Insyn",
-      "score": 58,
+      "score": 55,
       "score_detail": ""
     },
     {
@@ -608,7 +627,7 @@
       "amount_sek": 3451594.9999999995,
       "trade_date": "2026-11-16",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D836-1?s%C3%B6kfunktion=Insyn",
-      "score": 59,
+      "score": 56,
       "score_detail": "4x köp av samma person"
     },
     {
@@ -741,7 +760,7 @@
       "amount_sek": 6759999.999999999,
       "trade_date": "2026-11-10",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D681-1?s%C3%B6kfunktion=Insyn",
-      "score": 55,
+      "score": 53,
       "score_detail": "2x köp av samma person"
     },
     {
