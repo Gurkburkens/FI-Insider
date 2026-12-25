@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:04:37.102619",
+  "updated": "2026-12-25T12:56:12.865685",
   "threshold_sek": 1000000,
   "total": 519,
   "trades": [
@@ -19,8 +19,8 @@
       "amount_sek": 10254325.0,
       "trade_date": "2026-12-23",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E816-1?s%C3%B6kfunktion=Insyn",
-      "score": 62,
-      "score_detail": ""
+      "score": 67,
+      "score_detail": "2x köp av samma person"
     },
     {
       "id": "A004E803-1",
@@ -57,7 +57,7 @@
       "amount_sek": 10962500.0,
       "trade_date": "2026-12-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E811-1?s%C3%B6kfunktion=Insyn",
-      "score": 72,
+      "score": 70,
       "score_detail": "3x köp av samma person"
     },
     {
@@ -76,8 +76,8 @@
       "amount_sek": 51200000.0,
       "trade_date": "2026-12-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E797-1?s%C3%B6kfunktion=Insyn",
-      "score": 77,
-      "score_detail": "2x köp av samma person"
+      "score": 70,
+      "score_detail": ""
     },
     {
       "id": "A004E794-1",
@@ -95,8 +95,8 @@
       "amount_sek": 1059161.6136,
       "trade_date": "2026-12-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E794-1?s%C3%B6kfunktion=Insyn",
-      "score": 64,
-      "score_detail": "7x köp av samma person"
+      "score": 62,
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004E772-1",
@@ -114,7 +114,7 @@
       "amount_sek": 1563650.0,
       "trade_date": "2026-12-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E772-1?s%C3%B6kfunktion=Insyn",
-      "score": 46,
+      "score": 44,
       "score_detail": ""
     },
     {
@@ -133,7 +133,7 @@
       "amount_sek": 1431000.0,
       "trade_date": "2026-12-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E758-1?s%C3%B6kfunktion=Insyn",
-      "score": 51,
+      "score": 49,
       "score_detail": ""
     },
     {
@@ -209,7 +209,7 @@
       "amount_sek": 1220464.5,
       "trade_date": "2026-12-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E727-1?s%C3%B6kfunktion=Insyn",
-      "score": 52,
+      "score": 49,
       "score_detail": ""
     },
     {
@@ -228,7 +228,7 @@
       "amount_sek": 12966846.959999999,
       "trade_date": "2026-12-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E726-1?s%C3%B6kfunktion=Insyn",
-      "score": 65,
+      "score": 62,
       "score_detail": ""
     },
     {
@@ -247,7 +247,7 @@
       "amount_sek": 9521479.2,
       "trade_date": "2026-12-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E710-1?s%C3%B6kfunktion=Insyn",
-      "score": 56,
+      "score": 53,
       "score_detail": ""
     },
     {
@@ -266,7 +266,7 @@
       "amount_sek": 4527040.0,
       "trade_date": "2026-12-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/RapportHistorik/Index/A004E684?s%C3%B6kfunktion=Insyn",
-      "score": 38,
+      "score": 35,
       "score_detail": ""
     },
     {
@@ -305,7 +305,7 @@
       "trade_date": "2026-12-16",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E692-1?s%C3%B6kfunktion=Insyn",
       "score": 59,
-      "score_detail": "7x köp av samma person"
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004E656-1",
@@ -419,7 +419,7 @@
       "trade_date": "2026-12-14",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E561-1?s%C3%B6kfunktion=Insyn",
       "score": 75,
-      "score_detail": "7x köp av samma person"
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004E552-1",
@@ -665,7 +665,7 @@
       "amount_sek": 1435368.5,
       "trade_date": "2026-12-10",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E545-1?s%C3%B6kfunktion=Insyn",
-      "score": 55,
+      "score": 52,
       "score_detail": "2x köp av samma person"
     },
     {
@@ -684,7 +684,7 @@
       "amount_sek": 1597200.0,
       "trade_date": "2026-12-10",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E457-1?s%C3%B6kfunktion=Insyn",
-      "score": 53,
+      "score": 50,
       "score_detail": ""
     },
     {
@@ -836,7 +836,7 @@
       "amount_sek": 35087500.0,
       "trade_date": "2026-12-03",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E383-1?s%C3%B6kfunktion=Insyn",
-      "score": 49,
+      "score": 47,
       "score_detail": ""
     },
     {
@@ -2661,7 +2661,7 @@
       "trade_date": "2026-10-21",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004D281-1?s%C3%B6kfunktion=Insyn",
       "score": 62,
-      "score_detail": "7x köp av samma person"
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004D192-1",
@@ -5777,7 +5777,7 @@
       "trade_date": "2026-08-11",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B571-1?s%C3%B6kfunktion=Insyn",
       "score": 58,
-      "score_detail": "7x köp av samma person"
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004B559-1",
@@ -6157,7 +6157,7 @@
       "trade_date": "2026-07-29",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004B396-1?s%C3%B6kfunktion=Insyn",
       "score": 58,
-      "score_detail": "7x köp av samma person"
+      "score_detail": "6x köp av samma person"
     },
     {
       "id": "A004B395-1",
