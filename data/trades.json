@@ -1,8 +1,27 @@
 {
-  "updated": "2026-12-29T14:24:04.326793",
+  "updated": "2026-12-30T13:31:43.912404",
   "threshold_sek": 1000000,
-  "total": 522,
+  "total": 523,
   "trades": [
+    {
+      "id": "A004E904-1",
+      "published": "2026-12-29",
+      "company": "Alpcot Holding AB ser. B",
+      "person": "Björn Bringes",
+      "role": "Styrelseordförande",
+      "instrument": "Alpcot Holding AB ser. B",
+      "instrument_type": "Aktie",
+      "isin": "SE0016845655",
+      "trade_type": "Förvärv",
+      "volume": "3 833 714",
+      "price": "1,40",
+      "currency": "SEK",
+      "amount_sek": 5367199.6,
+      "trade_date": "2026-12-29",
+      "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E904-1?s%C3%B6kfunktion=Insyn",
+      "score": 63,
+      "score_detail": ""
+    },
     {
       "id": "A004E887-1",
       "published": "2026-12-29",
@@ -19,8 +38,8 @@
       "amount_sek": 1159146.0,
       "trade_date": "2026-12-28",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E887-1?s%C3%B6kfunktion=Insyn",
-      "score": 51,
-      "score_detail": "2x köp av samma person"
+      "score": 56,
+      "score_detail": "3x köp av samma person"
     },
     {
       "id": "A004E880",
@@ -798,7 +817,7 @@
       "amount_sek": 1454833.8,
       "trade_date": "2026-12-08",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E447-1?s%C3%B6kfunktion=Insyn",
-      "score": 43,
+      "score": 41,
       "score_detail": "2x köp av samma person"
     },
     {
@@ -817,7 +836,7 @@
       "amount_sek": 5100000.0,
       "trade_date": "2026-12-08",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004E402-1?s%C3%B6kfunktion=Insyn",
-      "score": 55,
+      "score": 53,
       "score_detail": ""
     },
     {
@@ -3743,8 +3762,8 @@
       "amount_sek": 1752000.0,
       "trade_date": "2026-09-17",
       "fi_url": "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Rapportsammanst%C3%A4llning/Index/A004C550-1?s%C3%B6kfunktion=Insyn",
-      "score": 41,
-      "score_detail": "2x köp av samma person"
+      "score": 46,
+      "score_detail": "3x köp av samma person"
     },
     {
       "id": "A004C549-1",
